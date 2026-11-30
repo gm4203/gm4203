@@ -12,11 +12,9 @@
 ---
 
 ### 🙋 About Me
-- 🎓 [학교명] [학과] 재학 중
-- 🔭 현재 **운영체제**와 **자료구조·알고리즘**을 공부하고 있어요
-- 🌱 매일 문제를 풀고 [codetree-TILs](https://github.com/gm4203/codetree-TILs)에 기록합니다
+- 🎓 한국외국어대학교글로벌캠퍼스 컴퓨터공학과 재학 중
 - 💬 관심 분야: 시스템 프로그래밍, 백엔드
-- 📫 연락: your-email@example.com
+- 📫 연락: skm3590@hufs.ac.kr
 
 ### 🛠 Tech Stack
 <p>
